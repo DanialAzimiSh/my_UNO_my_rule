@@ -1,0 +1,24 @@
+package org.example.domain.elements.card;
+
+import lombok.*;
+import org.example.domain.elements.OnTopCard;
+import org.example.domain.elements.Player;
+import org.example.domain.engine.TurnContext;
+
+@AllArgsConstructor
+@Getter
+public abstract class Card {
+
+    protected CardColor color;
+    protected String symbol;
+
+    public abstract boolean canBePlayedOn(OnTopCard top);
+
+    public abstract void applyEffect(TurnContext context, Player player);
+
+    @Override
+    public String toString(){
+        return symbol+" "+color;
+    };
+
+}
