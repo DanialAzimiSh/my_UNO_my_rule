@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Queue;
 import java.util.function.Supplier;
 
-public class HybridRefillStrategy implements DeckRefillStrategy{
+public class HybridRefillStrategy implements DeckRefillStrategy {
     private final Supplier<List<Card>> freshSupplier;
     private final int minSize;
 

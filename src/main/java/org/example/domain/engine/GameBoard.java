@@ -1,7 +1,6 @@
 package org.example.domain.engine;
 
 import lombok.Data;
-import lombok.RequiredArgsConstructor;
 import org.example.domain.elements.Deck;
 import org.example.domain.elements.OnTopCard;
 import org.example.domain.elements.Player;
@@ -27,10 +26,10 @@ public class GameBoard implements GameEngine {
     private Player winner;
 
     public GameBoard(List<Player> players) {
-        if (players.isEmpty() || players.size()>8 ){
+        if (players.isEmpty() || players.size() > 8) {
             throw new IllegalArgumentException("The list of players must contain at least 8 players");
         }
-        turnProcessor = new NormalTurnProcessorImpl(deck,players);
+        turnProcessor = new NormalTurnProcessorImpl(deck, players);
         this.players = players;
     }
 
@@ -55,7 +54,7 @@ public class GameBoard implements GameEngine {
 
     @Override
     public void inTurn() {
-        turnProcessor.processTurn(history,topCard, context);
+        turnProcessor.processTurn(history, topCard, context);
 
     }
 
@@ -67,7 +66,7 @@ public class GameBoard implements GameEngine {
 
     @Override
     public GameResult getResult() {
-        return new GameResult(winner, calculateScore(winner),0,getState());
+        return new GameResult(winner, calculateScore(winner), 0, getState());
     }
 
     @Override
@@ -100,6 +99,7 @@ public class GameBoard implements GameEngine {
     private void saveState() {
         history.add(getState());
     }
+
     private int calculateScore(Player winner) {
         return players.stream()
                 .filter(p -> p != winner)

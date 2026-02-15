@@ -8,11 +8,11 @@ import java.awt.*;
 @Getter
 @AllArgsConstructor
 public enum CardColor {
-    RED("Red","قرمز",Color.RED),
-    BLUE("Blue","آبی",Color.BLUE),
-    GREEN("Green","سبز",Color.GREEN),
-    YELLOW("Yellow","زرد",Color.YELLOW),
-    WILD("Wild","ویژه",Color.BLACK);
+    RED("Red", "قرمز", Color.RED),
+    BLUE("Blue", "آبی", Color.BLUE),
+    GREEN("Green", "سبز", Color.GREEN),
+    YELLOW("Yellow", "زرد", Color.YELLOW),
+    WILD("Wild", "ویژه", Color.BLACK);
 
     private String name;
     private String persianName;

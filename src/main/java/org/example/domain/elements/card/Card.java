@@ -1,8 +1,8 @@
 package org.example.domain.elements.card;
 
-import lombok.*;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
 import org.example.domain.elements.OnTopCard;
-import org.example.domain.elements.Player;
 import org.example.domain.engine.TurnContext;
 
 @AllArgsConstructor
@@ -19,8 +19,10 @@ public abstract class Card {
     public abstract int scoreValue();
 
     @Override
-    public String toString(){
-        return symbol+" "+color;
-    };
+    public String toString() {
+        return symbol + " " + color;
+    }
+
+    ;
 
 }

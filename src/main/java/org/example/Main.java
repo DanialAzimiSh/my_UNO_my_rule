@@ -1,10 +1,9 @@
 package org.example;
 
 import org.example.domain.bot.LittleBetterThanDumbestBot;
-import org.example.domain.gui.ConsoleRenderer;
-import org.example.domain.bot.DumbestBotYouEverSeen;
-import org.example.domain.engine.GameBoard;
 import org.example.domain.elements.Player;
+import org.example.domain.engine.GameBoard;
+import org.example.domain.gui.ConsoleRenderer;
 
 import java.util.List;
 
@@ -16,16 +15,18 @@ public class Main {
         Player bot4 = new LittleBetterThanDumbestBot("BOT-4");
 
         GameBoard engine = new GameBoard(
-                List.of(bot1, bot2,bot3,bot4)
+                List.of(bot1, bot2, bot3, bot4)
         );
         engine.initGame();
 
         ConsoleRenderer renderer = new ConsoleRenderer();
-
-        while (!engine.isGameOver()) {
+        while (engine.getWinner() == null) {
+            engine.beforeTurn();
+            engine.inTurn();
+            engine.afterTurn();
             renderer.render(engine.getState());
-            engine.nextTurn();
         }
+
 
         System.out.println("Winner: " +
                 engine.getResult().getWinner().getName());

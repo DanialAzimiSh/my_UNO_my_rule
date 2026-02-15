@@ -1,7 +1,6 @@
 package org.example.domain.elements.card.impl;
 
 import org.example.domain.elements.OnTopCard;
-import org.example.domain.elements.Player;
 import org.example.domain.elements.card.Card;
 import org.example.domain.elements.card.CardColor;
 import org.example.domain.engine.TurnContext;

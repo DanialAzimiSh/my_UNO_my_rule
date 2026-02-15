@@ -22,7 +22,7 @@ public class PlayerMove {
         return new PlayerMove(card, null);
     }
 
-    public static PlayerMove playWild(Card card,CardColor pickedColor) {
+    public static PlayerMove playWild(Card card, CardColor pickedColor) {
         return new PlayerMove(card, pickedColor);
     }
 

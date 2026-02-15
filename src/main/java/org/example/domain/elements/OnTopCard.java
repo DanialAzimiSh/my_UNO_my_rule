@@ -15,10 +15,10 @@ public class OnTopCard {
     private CardColor topCardColor;
 
     public void set(Card card) {
-        if (card.getColor()==CardColor.WILD){
+        if (card.getColor() == CardColor.WILD) {
             throw new IllegalStateException("You should pick color when card was WILD");
         }
-        this.card = card ;
+        this.card = card;
         this.topCardColor = card.getColor();
     }
 

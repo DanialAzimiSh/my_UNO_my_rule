@@ -6,12 +6,12 @@ import lombok.Getter;
 @AllArgsConstructor
 @Getter
 public enum CardType {
-    NUMBER("Number","عدد"),
-    SKIP("Skip","پرش"),
-    REVERSE("Reverse","برعکس"),
-    DRAW_TWO("Draw Two","دو تا بردار"),
-    DRAW_FOUR("Draw Four","چهار تا بردار"),
-    CHANGE("Change","تغییر");
+    NUMBER("Number", "عدد"),
+    SKIP("Skip", "پرش"),
+    REVERSE("Reverse", "برعکس"),
+    DRAW_TWO("Draw Two", "دو تا بردار"),
+    DRAW_FOUR("Draw Four", "چهار تا بردار"),
+    CHANGE("Change", "تغییر");
 
 
     private String name;
