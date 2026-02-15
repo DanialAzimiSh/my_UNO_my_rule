@@ -1,15 +1,21 @@
 package org.example.domain.engine;
 
+import java.util.List;
+
 public interface GameEngine {
     void initGame();
 
     void startGame();
 
-    void nextTurn();
+    void beforeTurn();
 
-    boolean isGameOver();
+    void inTurn();
+
+    void afterTurn();
 
     GameResult getResult();
 
     GameState getState();
+
+    List<GameState> gameHistory();
 }
