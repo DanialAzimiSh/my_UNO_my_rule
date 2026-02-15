@@ -18,7 +18,12 @@ public class WildDrawFourCard extends Card {
     }
 
     @Override
-    public void applyEffect(TurnContext context, Player player) {
+    public void applyEffect(TurnContext context) {
         context.addDraw(4);
+    }
+
+    @Override
+    public int scoreValue() {
+        return 25;
     }
 }

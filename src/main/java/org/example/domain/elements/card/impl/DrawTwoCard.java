@@ -18,7 +18,12 @@ public class DrawTwoCard extends Card {
     }
 
     @Override
-    public void applyEffect(TurnContext context, Player player) {
+    public void applyEffect(TurnContext context) {
         context.addDraw(2);
+    }
+
+    @Override
+    public int scoreValue() {
+        return 20;
     }
 }

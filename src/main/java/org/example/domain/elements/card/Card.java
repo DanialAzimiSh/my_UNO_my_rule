@@ -14,7 +14,9 @@ public abstract class Card {
 
     public abstract boolean canBePlayedOn(OnTopCard top);
 
-    public abstract void applyEffect(TurnContext context, Player player);
+    public abstract void applyEffect(TurnContext context);
+
+    public abstract int scoreValue();
 
     @Override
     public String toString(){

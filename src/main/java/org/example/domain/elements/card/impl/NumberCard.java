@@ -28,7 +28,12 @@ public class NumberCard extends Card {
     }
 
     @Override
-    public void applyEffect(TurnContext context, Player player) {
+    public void applyEffect(TurnContext context) {
 
+    }
+
+    @Override
+    public int scoreValue() {
+        return 5;
     }
 }

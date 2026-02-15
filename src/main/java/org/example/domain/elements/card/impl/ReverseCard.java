@@ -19,7 +19,12 @@ public class ReverseCard extends Card {
     }
 
     @Override
-    public void applyEffect(TurnContext context, Player player) {
+    public void applyEffect(TurnContext context) {
         context.reverse();
+    }
+
+    @Override
+    public int scoreValue() {
+        return 5;
     }
 }

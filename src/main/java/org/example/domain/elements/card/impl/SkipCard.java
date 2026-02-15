@@ -20,7 +20,12 @@ public class SkipCard extends Card {
     }
 
     @Override
-    public void applyEffect(TurnContext context, Player player) {
+    public void applyEffect(TurnContext context) {
         context.skipNext(true);
+    }
+
+    @Override
+    public int scoreValue() {
+        return 10;
     }
 }

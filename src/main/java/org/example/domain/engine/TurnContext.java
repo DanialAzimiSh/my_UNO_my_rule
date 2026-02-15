@@ -1,20 +1,21 @@
 package org.example.domain.engine;
 
-import lombok.Builder;
-import lombok.Data;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 
 @Getter
-@NoArgsConstructor
+//TODO this Class should convert to interface and each Context do unique ACT
 public class TurnContext {
 
     protected boolean skipNext;
     protected int drawCount;
     protected boolean reverse;
 
-    public void skipNext(boolean value) {
-        this.skipNext = value;
+    public TurnContext() {
+        reset();
+    }
+
+    public void skipNext() {
+        this.skipNext = true;
     }
 
     public void addDraw(int value) {
